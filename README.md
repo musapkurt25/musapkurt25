@@ -16,7 +16,7 @@
   * C# Windows Forms ile geliştirilmiş, kitap envanteri, üye takibi ve ödünç/iade süreçlerini yöneten masaüstü otomasyonu.
 * **[MSP Bilişim Kurumsal Web Platformu](https://github.com/musapkurt25/mspbilisim)** 
   * PHP ve modern web teknolojileri kullanılarak hazırlanan, kurumsal çözümler ve bilişim hizmetleri sunan web sitesi.
-* **[Telefon ve Aksesuar Satış Sistemi](https://github.com/musapkurt25/Telefon-ve-Aksesuar-Satis-Sistemi)** 
+* **[Telefon ve Aksesuar Satış Sistemi](https://github.com/musapkurt25/Telefon-ve-Aksesuar-Sat-Sistemi)** 
   * Mağaza stok, ürün ve satış operasyonlarını takip etmek için geliştirilmiş C# masaüstü yazılımı.
 
 
