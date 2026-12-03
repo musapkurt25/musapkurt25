@@ -1,16 +1,27 @@
-## Hi there 👋
+### Merhaba! Ben Musap 👋
+11. Sınıf Bilişim Teknolojileri Alanı öğrencisiyim. Yazılım dünyasına tutkuyla bağlı, masaüstü ve web tabanlı projeler geliştiren bir geliştiriciyim. 
 
-<!--
-**musapkurt25/musapkurt25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 💻 Teknolojiler ve Araçlar
+* **Diller & Teknolojiler:** C# (Windows Forms), PHP, HTML5, CSS3 , JavaScript , Python
+* **Veritabanı:** MySQL, MS Access / SQL Server
+* **Araçlar & Sürüm Kontrolü:** Git, GitHub, PowerShell, Netlify
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Öne Çıkan Projelerim
+
+* **[Kütüphane Yönetim Sistemi](https://github.com/musapkurt25/Kutuphane-Yonetim-Sistemi)** 
+  * C# Windows Forms ile geliştirilmiş, kitap envanteri, üye takibi ve ödünç/iade süreçlerini yöneten masaüstü otomasyonu.
+* **[MSP Bilişim Kurumsal Web Platformu](https://github.com/musapkurt25/mspbilisim)** 
+  * PHP ve modern web teknolojileri kullanılarak hazırlanan, kurumsal çözümler ve bilişim hizmetleri sunan web sitesi.
+* **[Telefon ve Aksesuar Satış Sistemi](https://github.com/musapkurt25/Telefon-ve-Aksesuar-Satis-Sistemi)** 
+  * Mağaza stok, ürün ve satış operasyonlarını takip etmek için geliştirilmiş C# masaüstü yazılımı.
+
+---
+
+### 📊 GitHub İstatistiklerim
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=musapkurt25&show_icons=true&theme=tokyonight" alt="Musap's GitHub Stats" />
+</p>
