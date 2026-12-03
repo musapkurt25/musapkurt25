@@ -23,5 +23,5 @@
 
 ### 📊 GitHub İstatistiklerim
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=musapkurt25&show_icons=true&theme=tokyonight" alt="Musap's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=musapkurt25&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
 </p>
