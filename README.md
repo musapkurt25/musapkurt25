@@ -21,4 +21,4 @@
 * **[Not Defteri Uygulaması](https://github.com/musapkurt25/Not-Defteri)** 
   * C# Windows Forms kullanılarak geliştirilmiş; satır/sütun takibi, akıllı menü yönetimi, metin arama entegrasyonu ve çoklu iletişim kanalları barındıran masaüstü metin editörü.
 * **[IoT Tabanlı Akıllı Kapı Otomasyonu](https://github.com/musapkurt25/Akilli_Kapi_Sistemi)**
-  * ESP8266 (NodeMCU), I2C LCD ekran, Servo motor ve EEPROM kalıcı hafıza desteğiyle geliştirilmiş web tabanlı erişim kontrol sistemi.
+  * ESP8266 (NodeMCU), I2C LCD ekran, Servo motor desteğiyle geliştirilmiş web tabanlı erişim kontrol sistemi.
