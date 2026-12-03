@@ -19,12 +19,4 @@
 * **[Telefon ve Aksesuar Satış Sistemi](https://github.com/musapkurt25/Telefon-ve-Aksesuar-Satis-Sistemi)** 
   * Mağaza stok, ürün ve satış operasyonlarını takip etmek için geliştirilmiş C# masaüstü yazılımı.
 
----
 
-### 📊 GitHub İstatistiklerim
-
-<p align="center">
-  <a href="https://githubcard.com/musapkurt25/card?utm_source=github&utm_medium=readme">
-    <img src="https://githubcard.com/musapkurt25.svg" alt="GitHubCard" />
-  </a>
-</p>
