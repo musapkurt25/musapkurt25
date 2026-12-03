@@ -4,7 +4,7 @@
 ---
 
 ### 💻 Teknolojiler ve Araçlar
-* **Diller & Teknolojiler:** C# (Windows Forms), PHP, HTML5, CSS3 , JavaScript , Python
+* **Diller & Teknolojiler:** C++ (Arduino),C# (Windows Forms), PHP, HTML5, CSS3 , JavaScript , Python
 * **Veritabanı:** MySQL, MS Access / SQL Server
 * **Araçlar & Sürüm Kontrolü:** Git, GitHub, PowerShell, Netlify
 
